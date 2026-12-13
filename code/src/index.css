@@ -1,0 +1,97 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    background: #fbfcf7;
+    font-family: "Manrope", sans-serif;
+    color: #10231f;
+  }
+
+  button,
+  a {
+    transition:
+      color 180ms ease,
+      background-color 180ms ease,
+      border-color 180ms ease,
+      transform 180ms ease;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: "Plus Jakarta Sans", "Manrope", sans-serif;
+  }
+}
+
+@layer components {
+  .form-field {
+    width: 100%;
+    border: 1px solid #d8e2dc;
+    border-radius: 1rem;
+    background: #fbfcfa;
+    padding: 0.95rem 1rem;
+    color: #10231f;
+    font-size: 0.875rem;
+    font-weight: 600;
+    outline: none;
+    transition:
+      border-color 180ms ease,
+      box-shadow 180ms ease;
+  }
+
+  .form-field:focus {
+    border-color: #0c675c;
+    box-shadow: 0 0 0 4px rgba(12, 103, 92, 0.08);
+  }
+
+  .form-field::placeholder {
+    color: #96a49f;
+  }
+
+  .section-title {
+    max-width: 760px;
+    font-family: "Plus Jakarta Sans", "Manrope", sans-serif;
+    font-size: clamp(2.25rem, 5vw, 3.7rem);
+    font-weight: 800;
+    line-height: 1.04;
+    letter-spacing: -0.045em;
+  }
+
+  .eyebrow {
+    color: #0c675c;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+}
+
+.hero-orb {
+  background:
+    radial-gradient(circle at 35% 35%, rgba(243, 170, 104, 0.55), transparent 45%),
+    radial-gradient(circle at 70% 65%, rgba(122, 194, 157, 0.55), transparent 52%);
+  filter: blur(10px);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+::selection {
+  background: #f3aa68;
+  color: #10231f;
+}
